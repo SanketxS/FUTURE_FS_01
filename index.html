@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+<header>
+  <h2 class="logo">Portfolio.</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-container">
+
+    <!-- LEFT TEXT -->
+    <div class="hero-text">
+      <h5>Hello, It's Me</h5>
+      <h1>S Sanket</h1>
+      <h3>And I'm A Student At SRM IST</h3>
+      <p>
+        An aspiring full-stack developer building modern web applications
+        with a focus on performance and usability.
+      </p>
+
+      <!-- SOCIAL ICONS -->
+      <div class="socials">
+        <a href="https://www.facebook.com/share/17syijssf3/?mibextid=wwXIfr" target="_blank">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="https://www.instagram.com/ft.sqnket" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://github.com/SanketxS" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/sanket-s-247a7537a/" target="_blank">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+
+      <a href="#about" class="btn">More About Me</a>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="hero-image">
+      <img src="images/profile.jpg" alt="Profile">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p>
+    My name is S Sanket, and I am currently a 2nd-year student at SRM IST with a strong interest in full-stack web development. 
+I enjoy building clean, responsive, and user-friendly web applications that focus on both performance and good design
+  </p>
+  <p>
+    I have hands-on experience working with HTML, CSS, JavaScript, Node.js, and Express, and I like turning ideas into 
+functional web projects. Through personal projects and continuous practice, I am improving my problem-solving skills 
+and understanding of modern web technologies.
+</p>
+  <p>
+I am always eager to learn new tools, explore emerging technologies, and grow as a developer while building 
+real-world applications that create meaningful user experiences
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <h2>My Skills</h2>
+
+  <div class="skill">
+    <span>HTML</span>
+    <div class="bar"><div class="progress html"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>CSS</span>
+    <div class="bar"><div class="progress css"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>JavaScript</span>
+    <div class="bar"><div class="progress js"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>Node.js</span>
+    <div class="bar"><div class="progress node"></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-container">
+    <div class="project-card">
+      <h3>PORTFOLIO WEBSITE</h3>
+      <p>Full-stack portfolio using HTML, CSS, JS & Node.js.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>CONTACT FORM API</h3>
+      <p>Express backend handling form submissions.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>CRUD APPLICATION</h3>
+      <p>CRUD app with frontend & backend integration.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="responseMsg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
